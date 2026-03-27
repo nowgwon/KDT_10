@@ -1,0 +1,14 @@
+names:
+- bus
+- car
+- truck
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: car_olc
+  url: https://universe.roboflow.com/jkplace/car_olc/dataset/2
+  version: 2
+  workspace: jkplace
+test: ../test/images
+train: ../train/images
+val: ../valid/images

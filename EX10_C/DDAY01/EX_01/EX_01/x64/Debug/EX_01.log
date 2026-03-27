@@ -1,0 +1,31 @@
+﻿  hello.c
+C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(31,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 2의 형식이 'size_t'입니다.
+      C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(31,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(32,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 2의 형식이 'size_t'입니다.
+      C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(32,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(33,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 '__int64'입니다.
+      C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(33,9):
+      서식 문자열에서 '%lld'을(를) 사용하는 것이 좋습니다.
+      C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(33,9):
+      서식 문자열에서 '%Id'을(를) 사용하는 것이 좋습니다.
+      C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(33,9):
+      서식 문자열에서 '%I64d'을(를) 사용하는 것이 좋습니다.
+  
+C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(33,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 2의 형식이 'size_t'입니다.
+      C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(33,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(34,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 2의 형식이 'size_t'입니다.
+      C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(34,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(35,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 2의 형식이 'size_t'입니다.
+      C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(35,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\EX_01\hello.c(27,13): warning C4305: '초기화 중': 'double'에서 'float'(으)로 잘립니다.
+  EX_01.vcxproj -> C:\Users\wornj\KDT_10SL\EX10_C\DAY01\EX_01\x64\Debug\EX_01.exe

@@ -1,0 +1,13 @@
+# dataset.yaml
+path: C:/Users/wornj/KDT_10SL/newmodel/dataset  # 데이터셋 최상위 폴더
+train: images/train  # 학습용 이미지 경로
+val: images/val      # 모의고사용 이미지 경로
+
+nc: 6  # 클래스 총 개수
+names: 
+  0: car
+  1: bus
+  2: truck
+  3: occluded_car
+  4: occluded_bus
+  5: occluded_truck

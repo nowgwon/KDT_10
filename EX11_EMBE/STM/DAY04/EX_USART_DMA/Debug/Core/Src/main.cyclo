@@ -1,0 +1,13 @@
+../Core/Src/main.c:98:13:uart_send	1
+../Core/Src/main.c:114:13:uart_send_dma_safe	5
+../Core/Src/main.c:155:6:HAL_UART_TxCpltCallback	3
+../Core/Src/main.c:181:13:trim_spaces	5
+../Core/Src/main.c:207:13:process_cmd	10
+../Core/Src/main.c:265:13:feed_rx_bytes	10
+../Core/Src/main.c:346:6:HAL_UARTEx_RxEventCallback	3
+../Core/Src/main.c:365:5:main	4
+../Core/Src/main.c:441:6:SystemClock_Config	3
+../Core/Src/main.c:489:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:520:13:MX_DMA_Init	1
+../Core/Src/main.c:541:13:MX_GPIO_Init	1
+../Core/Src/main.c:583:6:Error_Handler	1

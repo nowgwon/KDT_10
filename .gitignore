@@ -1,0 +1,44 @@
+# 1. AI 가중치 및 캐시 파일 (용량 킬러)
+*.pt
+*.pth
+*.weights
+*.cache
+*.onnx
+
+# 2. 이미지 및 영상 데이터 (다 모이면 수 기가바이트)
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+*.mov
+
+# 3. 데이터 및 라벨링 텍스트
+*.csv
+*.json
+*.npy
+*.txt
+dataset/
+data/
+
+# 4. 학습 로그 및 결과물 폴더 (자잘한 파일 뭉치)
+runs/
+newmodel/runs/
+newmodel/video_analysis_results/
+wandb/
+
+# 5. 파이썬 가상환경 및 찌꺼기
+__pycache__/
+*.pyc
+venv/
+env/
+.env/
+
+# 6. 압축 파일
+*.zip
+*.tar
+*.gz
+
+# 딥러닝 모델 변환 파일 및 C++ 캐시 파일 제외
+*.engine
+*.ipch
